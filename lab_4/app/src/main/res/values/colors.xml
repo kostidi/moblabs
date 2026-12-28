@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="box_bg">#FFF59D</color>
+    <color name="text_color">#0D47A1</color>
+    <color name="author_bg">#263238</color>
+    <color name="author_text">#25FA88</color>
+</resources>

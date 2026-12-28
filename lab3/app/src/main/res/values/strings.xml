@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">lab3</string>
+    <string name="fakefio" />
+    <string name="fio">Камышанов Константин, гр. БОМ41ПИА</string>
+    <string name="textforedit">Введите текст</string>
+</resources>

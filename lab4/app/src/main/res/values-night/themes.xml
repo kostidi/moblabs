@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Lab4" parent="Base.Theme.AppCompat.Dialog.Alert">
+        <item name="android:background">#5f3a2a00</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:typeface">monospace</item>
+    </style>
+
+    <style name="Theme.Lab4" parent="Base.Theme.Lab4" />
+</resources>
